@@ -10,13 +10,15 @@ The entire data analysis workflow was performed, from data acquisition and clean
 
 Below is a screenshot of the final Power BI dashboard, which summarizes the key findings of the analysis.
 
-![Final Power BI Dashboard]
+Final Power BI Dashboard
+<img width="1342" height="751" alt="image" src="https://github.com/user-attachments/assets/3f5d50fd-034f-401e-99da-a6c40ad3ce5c" />
 
-## Key Findings
+# Key Findings
+* **Significant Value Disparity Across Neighborhoods:** The analysis reveals a stark contrast in average property values across Boston. The dashboard clearly visualizes which neighborhoods command the highest market values, offering a clear hierarchy of the local real estate landscape.
 
-* **Significant Value Disparity:** The analysis revealed a wide range of average property values across different Boston neighborhoods, with areas like Readville and the central Boston district showing significantly higher values than others.
-* **Property Type Influence:** The type of property (e.g., single-family vs. condo) is a major driver of value, a factor which can be explored using the interactive slicers on the dashboard.
-* **Historical Context:** The "Year Built" slicer allows for analysis of properties from different eras, showing how historical inventory contributes to the current market.
+* **Identification of Key Market Drivers:** Using the interactive slicers, the report demonstrates that property type (LU_DESC) and age (YR_BUILT) are significant drivers of value. Users can dynamically filter the data to isolate specific market segments, such as modern condos versus older single-family homes.
+
+* **High-Level Market Overview:** The Key Performance Indicator (KPI) cards provide an immediate, data-driven summary of the entire market, including the total assessed value, average living area, and the total number of properties analyzed.
 
 ## Data Source
 
